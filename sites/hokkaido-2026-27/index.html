@@ -8,11 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=7b">
 </head>
 <body>
 <div class="snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="page"><div class="langbar"><span>中文</span><a href="en.html">EN</a></div>
+<div id="dbar-top"></div><nav class="dbar" role="tablist" aria-label="每日行程分頁"><div class="dbar-in"><a class="dtab" role="tab" id="tab-overview" href="#overview" aria-controls="overview" style="--c:var(--sakura-2)"><b>總覽</b><small>全程</small></a><a class="dtab" role="tab" id="tab-1226" href="#day-1226" aria-controls="day-1226" style="--c:var(--c-move)"><b>12/26</b><small>六</small></a><a class="dtab" role="tab" id="tab-1227" href="#day-1227" aria-controls="day-1227" style="--c:var(--c-onsen)"><b>12/27</b><small>日</small></a><a class="dtab" role="tab" id="tab-1228" href="#day-1228" aria-controls="day-1228" style="--c:var(--c-move)"><b>12/28</b><small>一</small></a><a class="dtab" role="tab" id="tab-1229" href="#day-1229" aria-controls="day-1229" style="--c:var(--c-city)"><b>12/29</b><small>二</small></a><a class="dtab" role="tab" id="tab-1230" href="#day-1230" aria-controls="day-1230" style="--c:var(--c-move)"><b>12/30</b><small>三</small></a><a class="dtab" role="tab" id="tab-1231" href="#day-1231" aria-controls="day-1231" style="--c:var(--c-nye)"><b>12/31</b><small>四</small></a><a class="dtab" role="tab" id="tab-0101" href="#day-0101" aria-controls="day-0101" style="--c:var(--c-onsen)"><b>1/1</b><small>五</small></a><a class="dtab" role="tab" id="tab-0102" href="#day-0102" aria-controls="day-0102" style="--c:var(--c-move)"><b>1/2</b><small>六</small></a><a class="dtab" role="tab" id="tab-0103" href="#day-0103" aria-controls="day-0103" style="--c:var(--c-ride)"><b>1/3</b><small>日</small></a><a class="dtab" role="tab" id="tab-0104" href="#day-0104" aria-controls="day-0104" style="--c:var(--c-move)"><b>1/4</b><small>一</small></a></div></nav>
+<div class="tabpane" id="overview" role="tabpanel" aria-labelledby="tab-overview">
 <!-- ============ HERO ============ -->
 <header class="hero">
   <svg class="hero-art" viewBox="0 0 360 170" role="img" aria-label="雪覆蓋的羊蹄山與粉紅色太陽">
@@ -29,6 +31,7 @@
     </g>
   </svg>
   <div class="mark">北 海 道</div>
+  <p class="count" data-start="2026-12-26" data-tpl-before="距離出發還有 &lt;b&gt;{d}&lt;/b&gt; 日" data-tpl-during="旅程第 &lt;b&gt;{n}&lt;/b&gt; 天" data-after="旅程已完成，歡迎回家"></p>
   <h1>北海道跨年之旅</h1>
   <p class="lede">9晚、1部四驅租車、2個 snowboard 日、煙花下的倒數,還有元旦日在湖景溫泉泡一泡。所有住宿都已經 book 好。這一頁就是圍繞住宿排好的計劃。</p>
 
@@ -118,170 +121,8 @@
     <span><i class="hk" style="--c:var(--c-onsen)">湯</i>溫泉</span>
   </div>
 
-  <div class="days">
-
-    <article class="day" style="--c:var(--c-move)">
-      <div class="dh"><i class="hk">旅</i><div><span class="date">12月26日（六）</span><span class="base">住宿：Furano Mount Villa</span></div></div>
-      <h4>抵達、取車、夜間駕車到富良野</h4>
-      <ul>
-        <li>14:20 抵達。兩個航廈之間的 3F 連接通道部分封閉，直到 2027 年 6 月左右，所以要多預留 10 分鐘。</li>
-        <li>16:30 在 Nippon Rent-A-Car 取車，檢查雪胎。預留 20 至 40 分鐘。</li>
-        <li>17:00 出發。約 19:40 至 19:55 到達，在 19:00 至 20:00 的自助 check-in 時段內，沒有任何餘裕。天色由 16:05 起變黑，所以要慢慢開。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>取車前在機場吃晚餐：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E5%87%A6%20%E3%81%8D%E3%81%8F%E3%82%88%E9%A3%9F%E5%A0%82%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%BA%97%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">Kikuyo Shokudo</a> 海鮮丼，11:00 至 20:30，國內線 3F。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B5%B7%E8%80%81%E5%96%84%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">Ebizen</a> 天婦羅丼，營業至 19:30。</div>
-        <div><b>駕車：</b>127 km，平時 1 小時 51 分，冬天約 2 小時 25 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-      <details class="why"><summary>如果出了狀況</summary><div>道東自動車道遇到下雪或封路：在千歲惠庭 JCT 之前改走瀧川路線。趕不及 check-in：訊息通知 villa（已列在要馬上 book 的清單上）。還是肚餓：Lawson Wakamatsu-cho 24 小時營業（未核實）。Plan B 晚餐：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%94%AF%E6%88%91%E7%8B%AC%E5%B0%8A%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Yuiga Dokuson</a>，星期六 11:00 至 21:00，last order 20:30，只收現金。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-onsen)">
-      <div class="dh"><i class="hk">湯</i><div><span class="date">12月27日（日）</span><span class="base">美瑛一日遊 · 住宿：富良野</span></div></div>
-      <h4>美瑛山丘、藍色瀑布、泡溫泉、白金青池點燈</h4>
-      <ul>
-        <li>09:30 離開 villa。約 10:20 到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">Ken &amp; Mary 之樹</a>一帶的拼布之路 (Patchwork Road) 看雪景，聖誕樹之木和親子之木都在附近。田地是私人農地，只可以在路邊拍照。冬天有些小路沒有剷雪，只走已清理的路。</li>
-        <li>11:30 在美瑛市區吃午餐，車程 5 分鐘。</li>
-        <li>12:45 趁天光去<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">白鬚瀑布</a>，下面的河水仍然是藍色。泊在白金觀光中心的免費停車場。步道結冰，要小心。</li>
-        <li>13:15 至 15:45 在白金溫泉泡日歸湯：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A3%AE%E3%81%AE%E9%9B%AB%20RIN%20%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">森の雫 RIN</a>（即以前的大雪山白金觀光酒店），約 ¥1,200，11:00 至 21:00；或者<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B9%AF%E5%85%83%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89%E3%83%9B%E3%83%86%E3%83%AB%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">湯元白金溫泉酒店</a>，約 ¥1,200，營業時間未確認。兩個價錢都來自資訊網站，12月中再確認。有紋身的話，可能有限制。</li>
-        <li>16:30 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">白金青池</a>點燈，16:30 至 21:00，免費，泊車 ¥1,000。16:30 至 18:00 最多人，天氣差會取消。池面已結冰，看到的是雪地上的燈光，不是藍色池水。瀑布也亮燈到 21:00，想再看一次可以順路去。</li>
-        <li>17:45 摸黑開車回 villa。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B4%8B%E9%A3%9F%E3%81%A8Cafe%20%E3%81%98%E3%82%85%E3%82%93%E3%81%BA%E3%81%84%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">Junpei</a>，炸蝦丼，午市約 11:00 至 15:00，賣完即止；休息日和新年營業時間未確認，電話 0166-92-1028。Backup 是<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%BE%8E%E7%91%9B%E9%81%B8%E6%9E%9C%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">美瑛選果</a>市場，去年 12月27日有開。約 19:00 晚餐在 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%94%AF%E6%88%91%E7%8B%AC%E5%B0%8A%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Yuiga Dokuson</a>，香腸咖喱 ¥1,550（HK$79），星期日營業至 21:00，last order 20:30，只收現金，不用 book。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8F%E3%81%BE%E3%81%92%E3%82%89%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Kumagera</a>，星期日有營業，last order 21:00，新年期間不接受預約。</div>
-        <div><b>駕車：</b>villa 到 Ken &amp; Mary 之樹 36 公里，平常 39 分鐘，冬季約 55 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>再到白鬚瀑布 22 公里，平常 25 分鐘，冬季約 35 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8&amp;destination=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>瀑布到白金青池 3.3 公里，平常 5 分鐘，冬季約 10 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>白金青池回 villa，同一條路 36 公里，平常 42 分鐘，冬季約 55 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-      <details class="why"><summary>為甚麼不在富良野滑雪？</summary><div>我們把 snowboard 日改到 1月3日（日）的札幌手稻滑雪場，讓美瑛有完整的一天。現在不用買富良野的 lift pass。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-move)">
-      <div class="dh"><i class="hk">旅</i><div><span class="date">12月28日（一）</span><span class="base">住宿：UNWIND Otaru</span></div></div>
-      <h4>到動物園看企鵝，然後去小樽</h4>
-      <ul>
-        <li>07:30 早餐，08:45 出發。約 10:10 到動物園，10:30 開門，15:30 關門（最後入場 15:00）。12月30日至1月1日休園。成人門票 ¥1,000，在門口購買。</li>
-        <li>如果已經開始，約 11:00 看企鵝散步。2026-27 年度的開始日期還未公布，所以 12 月中要再查。之後看海豹、北極熊、小熊貓和猴山。</li>
-        <li>13:15 離開動物園去吃午餐，14:15 上路，17:15 至 17:30 到小樽。</li>
-        <li>18:00 看小樽運河燈光，從酒店步行 4 分鐘，亮燈到 22:30。晚餐 19:00。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>早餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8%20%E3%82%A8%E3%83%99%E3%83%AB%E3%82%B5%20%E5%AF%8C%E8%89%AF%E9%87%8E%20Hostel%20TOMAR" target="_blank" rel="noopener">EVELSA</a> ¥1,100，backup 是 Seicomart 或 Lawson。午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%82%E3%81%95%E3%81%B2%E3%81%8B%E3%82%8F%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%9D%91%20%E6%97%AD%E5%B7%9D" target="_blank" rel="noopener">旭川拉麵村</a>，Aoba 醬油拉麵約 ¥950，backup 是同一個大廳的 Baikoken 或 Santoka。晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E3%81%8A%E3%82%8A%E9%AE%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">小樽おり鮨</a> 19:00 入座，¥6,000 至 7,999，已 book。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8B%A5%E9%B6%8F%E6%99%82%E4%BB%A3%20%E3%81%AA%E3%82%8B%E3%81%A8%20%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">若雞時代 なると</a>炸雞（zangi），不用 book。</div>
-        <div><b>駕車：</b>58 km，平時 1 小時 05 分，冬天約 1 小時 25 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>之後 185 km，平時 2 小時 21 分，冬天約 3 小時 05 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;travelmode=driving" target="_blank" rel="noopener">路線</a> 事先要加油。</div>
-      </div>
-      <details class="why"><summary>動物園與泊車備註</summary><div>停在正門，約有 200 個免費車位，而且最快滿；東門約有 300 個免費車位。不去 Cheese Factory 才趕得及 11:00 的企鵝散步。後備午餐：動物園 Central Shokudo 12:15，14:00 離開。酒店泊車有 5 個車位，¥1,500，先到先得。Backup 是 Tourist Parking No.1 或 No.2，上限 ¥1,000。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-city)">
-      <div class="dh"><i class="hk">食</i><div><span class="date">12月29日（二）</span><span class="base">住宿：UNWIND Otaru</span></div></div>
-      <h4>小樽full day，天狗山看夜景</h4>
-      <ul>
-        <li>08:30 酒店早餐，7:30 至 10:00。</li>
-        <li>可選 10:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">小樽水族館</a>，冬季 10:00 至 16:00，¥1,300，企鵝散步 11:30、12:40、13:30 和 14:40，免費泊車。</li>
-        <li>15:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E6%B4%8B%E8%8F%93%E5%AD%90%E8%88%97%E3%83%AB%E3%82%BF%E3%82%AA%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">LeTAO 本店</a> Double Fromage cafe，last order 17:30，到達時領取排隊票。之前可選：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A7%E9%9D%92%E5%B1%B1%E5%88%A5%E9%82%B8%20%E5%B0%8F%E6%A8%BD%E8%B2%B4%E8%B3%93%E9%A4%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Old Aoyama Villa</a>，¥1,100，開放到 15:00。</li>
-        <li>16:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">天狗山纜車</a>，日落約 16:10，來回 ¥2,000。最後一班上山 19:48，最後一班下山 20:00。大風可能停開。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐 12:30 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%91%E5%AE%BF%20%E9%9D%92%E5%A1%9A%E9%A3%9F%E5%A0%82%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Aotsuka Shokudo</a> 鯡魚丼，只收現金，營業時間不確定：致電 0134-22-8034。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">三角市場</a>海鮮丼，6:00 至 17:00。晚餐 18:30 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%97%E5%87%A6%E6%B5%9C%E8%B0%B7%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Sushi-dokoro Hamatani</a>，¥10,000 至 14,999，已 book。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%94%BF%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">政壽司本店</a>，¥5,000 至 5,999。</div>
-        <div><b>駕車：</b>酒店到天狗山 3.4 km，平時 8 分鐘，冬天約 15 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-    </article>
-
-    <article class="day" style="--c:var(--c-move)">
-      <div class="dh"><i class="hk">旅</i><div><span class="date">12月30日（三）</span><span class="base">住宿：My Ecolodge，俱知安</span></div></div>
-      <h4>在小樽玩半天，然後去二世古</h4>
-      <ul>
-        <li>09:30 逛堺町通：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8B%E3%81%BE%E6%A0%84%20%E5%B7%A5%E5%A0%B4%E7%9B%B4%E5%A3%B2%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Kamaei 工場直營店</a>熱辣辣的魚肉卷（9:00 至 18:00）、音樂盒堂本館（免費）、日間的運河。11:00 前 check-out。</li>
-        <li>11:00 提早吃午餐。星期三大部分壽司店休息，所以我們吃海鮮丼。</li>
-        <li>12:45 加油出發。約 14:30 至 15:00 到 lodge。15:00 起可以 check-in，也提供行李寄存。</li>
-        <li>晚上：lodge 包晚餐。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐 11:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B%20%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82%20%E5%B0%8F%E6%A8%BD%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4" target="_blank" rel="noopener">Takinami Shokudo</a>，海鮮丼 ¥3,000 至 3,999，只收現金，派籌排隊，所以 11:00 要到。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AD%9A%E7%9C%9F%20%E5%AF%BF%E5%8F%B8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Uomasa</a> 壽司午餐 12:00 至 14:00，星期日休息。</div>
-        <div><b>駕車：</b>67 km，平時 1 小時 15 分，冬天約 1 小時 40 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-      <details class="why"><summary>今晚要租裝備嗎？</summary><div>如果在二世古租，比羅夫坂的 Niseko Sports 營業到 20:30。如果店方容許，今晚可以先取板（未核實）。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-nye)">
-      <div class="dh"><i class="hk">祝</i><div><span class="date">12月31日（四）</span><span class="base">snowboard 日 2 · 跨年夜 · 住宿：二世古</span></div></div>
-      <h4>滑一整天，看兩次煙花</h4>
-      <ul>
-        <li>07:00 lodge 早餐，然後坐 lodge 的 shuttle bus 到比羅夫山腳，1.3 km。要提前 24 小時預約 shuttle bus。</li>
-        <li>08:30 至 16:15 滑比羅夫和花園，想的話也可以滑二世古村或安努普利。1 日 All Mountain pass。</li>
-        <li>17:30 在 lodge 晚餐，已包。請安排在 19:00 前吃完的時段。</li>
-        <li>20:00 比羅夫煙花，然後 23:30 太鼓表演和 23:59 二世古村煙花。完整時間表見跨年夜部分。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐約 11:15 在 <a href="https://www.google.com/maps/search/?api=1&amp;query=NEST813%20%E3%83%8B%E3%82%BB%E3%82%B3%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">NEST813</a>，Ace 纜車山頂，可以看到羊蹄山景色，11:00 至 16:00，約 ¥3,000 至 6,000。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E8%89%B2%20%E3%83%8B%E3%82%BB%E3%82%B3%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%92%E3%83%A9%E3%83%95%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">Sanshoku</a>，King 纜車山腳，11:00 至 15:00。避開 11:45 至 13:30。</div>
-        <div><b>駕車：</b>lodge 到二世古村 9.3 km，平時 13 分鐘，冬天約 20 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E3%83%8B%E3%82%BB%E3%82%B3%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>負責駕駛的人今晚不喝酒，因為 1月1日 08:30 就要出發。</div>
-      </div>
-    </article>
-
-    <article class="day" style="--c:var(--c-onsen)">
-      <div class="dh"><i class="hk">湯</i><div><span class="date">1月1日（五）</span><span class="base">住宿：Toya Kohan Tei，洞爺湖</span></div></div>
-      <h4>地獄谷，然後去看到湖景的溫泉</h4>
-      <ul>
-        <li>07:30 早餐，check-out，買飯糰以防萬一。08:30 出發。</li>
-        <li>約 10:40 到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">登別地獄谷</a>：免費，24 小時開放，停車場 ¥500，步行 3 至 5 分鐘進入。</li>
-        <li>11:00 至 12:00 泉源公園新年搗年糕，2026 年有免費清酒和紅豆湯（shiruko）。2027 年的時間還未公布，所以這是去年的時間。</li>
-        <li>13:00 離開。最遲 13:45 要離開登別。約 14:10 到洞爺，在 15:00 check-in 之前：沿湖邊散步和去洞爺湖神社。</li>
-        <li>15:00 check-in，在 16:08 日落前去 9 樓泡湯。約 18:00 吃 buffet 晚餐。燈飾隧道 17:00 至 22:00。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐 12:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%A9%E6%B3%89%E5%B8%82%E5%A0%B4%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">Onsen Ichiba</a>，海鮮丼和閻魔炒麵，1月1日是否營業未核實。Backup 是第一滝本館的 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%9D%E3%81%B0%E5%87%A6%20%E3%81%84%E3%81%A7%E3%82%86%E3%81%9D%E3%81%B0%20%E7%AC%AC%E4%B8%80%E6%BB%9D%E6%9C%AC%E9%A4%A8%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">Ideyu Soba</a>，11:30 至 14:00，星期四休息。第三選擇 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E3%81%AE%E5%A4%A7%E7%8E%8B%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89%E5%BA%97%20%E7%99%BB%E5%88%A5" target="_blank" rel="noopener">Aji no Daio</a> 拉麵 ¥900。</div>
-        <div><b>駕車：</b>103 km，平時 1 小時 38 分，冬天約 2 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>之後 55 km，平時 51 分鐘，冬天約 1 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a> 每程路費約 ¥1,450。</div>
-      </div>
-      <details class="why"><summary>為甚麼不去大湯沼？</summary><div>大湯沼的停車場和道路由 11 月下旬到 4 月下旬封閉。冬天只有地獄谷和經 Sekisuitei 入口進入的足湯開放。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-move)">
-      <div class="dh"><i class="hk">旅</i><div><span class="date">1月2日（六）</span><span class="base">住宿：Daiwa Roynet，札幌</span></div></div>
-      <h4>有珠山纜車，回札幌，新年參拜</h4>
-      <ul>
-        <li>07:00 早餐，約 08:40 check-out。</li>
-        <li>09:00 至 10:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%A3%AE%E7%9E%A5" target="_blank" rel="noopener">有珠山纜車</a>：單程 6 分鐘，先到湖景觀景台，再步行 7 至 10 分鐘到火山口觀景點。來回 ¥2,000，泊車 ¥500。12月營業時間是 9:00 至 16:00；2027年1月的時間未公布（去年 1月1日至11日有開），12月中再確認。山頂有雲的話就不去。</li>
-        <li>10:15 出發。預設走高速公路，路費約 ¥4,080。只有在 08:00 的路面鏡頭顯示中山峠暢通時，才走國道230號。</li>
-        <li>約 13:00 到達。酒店塔樓停車場每晚 ¥1,500，先到先得，星期六很早就滿。</li>
-        <li>14:30 至 16:00 到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">北海道神宮</a>新年參拜，神門 6:00 至 18:00。坐地鐵到圓山公園再步行 15 分鐘；停車場很小。人會很多。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>約 13:15 午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%BF%E3%82%8C%20%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Sumire 薄野</a>味噌拉麵，11:00 至 24:00，先打電話。如果走國道230號，就改去定山溪的 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A3%9F%E5%A0%82%E3%81%84%E3%81%A1%20%E5%AE%9A%E5%B1%B1%E6%B8%93" target="_blank" rel="noopener">Shokudo Ichi</a>，營業到 15:00。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BC%9F%E5%AD%90%E5%B1%88%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Ramen Yokocho Teshikaga</a>。19:00 晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%98%E3%82%93%E3%81%8E%E3%81%99%E3%81%8B%E3%82%93%20%E3%83%9E%E3%83%AB%E3%82%BF%E3%82%B1%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Marutake</a>成吉思汗烤羊肉，¥6,000 至 7,999：只接受當天電話預約，15:00 起。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E7%82%89%E7%AB%AF%E7%84%BC%E3%81%8D%20%E7%AF%9D%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Kagari</a>爐端燒。</div>
-        <div><b>駕車：</b>酒店到纜車站 5.8 公里，平常 8 分鐘，冬季約 15 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;destination=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>高速公路 145 公里，平常 2 小時 02 分鐘，冬季約 2 小時 40 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>國道230號 107 公里，平常 1 小時 56 分鐘，冬季約 2 小時 35 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-    </article>
-
-    <article class="day" style="--c:var(--c-ride)">
-      <div class="dh"><i class="hk">雪</i><div><span class="date">1月3日（日）</span><span class="base">snowboard 日 2 · 住宿：Daiwa Roynet，札幌</span></div></div>
-      <h4>手稻 snowboard，藻岩山藍調時刻，蟹宴晚餐</h4>
-      <ul>
-        <li>06:30 早餐，08:15 出發去<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">札幌手稻滑雪場 Highland 區</a>，走免費道路。札樽自動車道快不了多少，還要付路費。比較平緩的 Olympia 區是 19 公里，平常 34 分鐘，冬季約 45 分鐘。</li>
-        <li>09:00 至 14:00 滑雪。上季營業時間是 9:00 至 16:00，2026-27 年度未公布。新年是本地人的高峰期，lift pass 在網上買，9:00 前到。</li>
-        <li>14:30 開車回酒店，泊好車，休息。</li>
-        <li>16:00 坐的士到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">藻岩山纜車</a>，11:00 至 22:00，最後一班上山 21:30，來回 ¥2,100。留到藍調時刻，日落約 16:10。</li>
-        <li>晚飯後去看站前通白色燈樹節，亮燈 16:30 至 22:00。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>午餐在滑雪場吃（未做資料搜集）。18:30 晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6%20%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Kani Honke 站前本店</a>，懷石料理 ¥7,800 起，要預先 book。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%20%E3%81%A0%E3%82%8B%E3%81%BE%20%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Daruma 本店</a>，1月3日 17:00 重開，要排隊，不接受預約。負責駕駛的人不喝酒，因為明天要還車。</div>
-        <div><b>駕車：</b>單程 21 公里，平常 38 分鐘，冬季約 50 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-      <details class="why"><summary>Lift pass、裝備和刪掉的行程</summary><div>一日 lift pass 網上 ¥8,800，櫃檯 ¥9,800。在滑雪場租裝備（12月26日至1月3日價錢）：board 和 boots ¥10,500，連外套和褲 ¥18,900。停車費未查到。為了滑雪刪掉了札幌啤酒博物館和 GARAKU 湯咖喱。白色戀人公園 1月3日 10:00 至 17:00 開放（1月2日休息）；大倉山纜車 12月31日至1月3日休息。</div></details>
-    </article>
-
-    <article class="day" style="--c:var(--c-move)">
-      <div class="dh"><i class="hk">旅</i><div><span class="date">1月4日（一）</span><span class="base">HX691 15:20</span></div></div>
-      <h4>還車，飛回家</h4>
-      <ul>
-        <li>07:00 早餐。09:45 離開酒店，停車場 6:00 開始開放。</li>
-        <li>在營業所附近加油，然後 11:15 至 11:45 還車。營業所營業時間 7:00 至 21:00，還車期限是 12:30。</li>
-        <li>12:15 到航廈吃午餐，距離 15:20 的航班還有很多時間。</li>
-      </ul>
-      <div class="meta">
-        <div><b>食：</b>早餐在酒店 buffet。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%80%8D%E7%85%8E%E8%88%8E%20%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Ramen Baisensha</a>，8:00 起營業。午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">北海道拉麵道場</a>，國內線 3F，在安檢前。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E8%8C%B6%E5%B1%8B%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">どんぶり茶屋</a>，10:30 至 20:30。</div>
-        <div><b>駕車：</b>47 km，平時 53 分鐘，冬天約 1 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div>
-      </div>
-    </article>
-
-  </div>
+  <p class="lede">點一下打開當天的行程和相片</p><div class="dcards"><a class="dcard" href="#day-1226" style="--c:var(--c-move)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Snowing_Shin-Chitose_Airport_20090220.JPG/960px-Snowing_Shin-Chitose_Airport_20090220.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">旅</i>12月26日（六）</span><b>抵達、取車、夜間駕車到富良野</b><small>住宿：Furano Mount Villa</small></span></a><a class="dcard" href="#day-1227" style="--c:var(--c-onsen)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tree_of_Ken%26Mary.jpg/960px-Tree_of_Ken%26Mary.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">湯</i>12月27日（日）</span><b>美瑛山丘、藍色瀑布、泡溫泉、白金青池點燈</b><small>美瑛一日遊 · 住宿：富良野</small></span></a><a class="dcard" href="#day-1228" style="--c:var(--c-move)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Asahiyama_zoo_Penguin.jpg/960px-Asahiyama_zoo_Penguin.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">旅</i>12月28日（一）</span><b>到動物園看企鵝，然後去小樽</b><small>住宿：UNWIND Otaru</small></span></a><a class="dcard" href="#day-1229" style="--c:var(--c-city)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sakaimachi_street_Otaru_Hokkaido12s3.jpg/960px-Sakaimachi_street_Otaru_Hokkaido12s3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">食</i>12月29日（二）</span><b>小樽full day，天狗山看夜景</b><small>住宿：UNWIND Otaru</small></span></a><a class="dcard" href="#day-1230" style="--c:var(--c-move)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Yotei-zan-from-hirafu.jpg/960px-Yotei-zan-from-hirafu.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">旅</i>12月30日（三）</span><b>在小樽玩半天，然後去二世古</b><small>住宿：My Ecolodge，俱知安</small></span></a><a class="dcard" href="#day-1231" style="--c:var(--c-nye)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Niseko_United_Ski_Resort_in_Hokkaido_Japan.jpg/960px-Niseko_United_Ski_Resort_in_Hokkaido_Japan.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">祝</i>12月31日（四）</span><b>滑一整天，看兩次煙花</b><small>snowboard 日 2 · 跨年夜 · 住宿：二世古</small></span></a><a class="dcard" href="#day-0101" style="--c:var(--c-onsen)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_10.jpg/960px-Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_10.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">湯</i>1月1日（五）</span><b>地獄谷，然後去看到湖景的溫泉</b><small>住宿：Toya Kohan Tei，洞爺湖</small></span></a><a class="dcard" href="#day-0102" style="--c:var(--c-move)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan01s3.jpg/960px-130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan01s3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">旅</i>1月2日（六）</span><b>有珠山纜車，回札幌，新年參拜</b><small>住宿：Daiwa Roynet，札幌</small></span></a><a class="dcard" href="#day-0103" style="--c:var(--c-ride)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sapporo_Teine_Ski_Resort._%2831250544382%29.jpg/960px-Sapporo_Teine_Ski_Resort._%2831250544382%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">雪</i>1月3日（日）</span><b>手稻 snowboard，藻岩山藍調時刻，蟹宴晚餐</b><small>snowboard 日 2 · 住宿：Daiwa Roynet，札幌</small></span></a><a class="dcard" href="#day-0104" style="--c:var(--c-move)"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Miso_ramen_of_Sapporo_01.jpg/960px-Miso_ramen_of_Sapporo_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="dc-txt"><span class="dc-date"><i class="hk">旅</i>1月4日（一）</span><b>還車，飛回家</b><small>HX691 15:20</small></span></a></div>
 </section>
-<!-- ============ NYE ============ -->
 <section id="nye">
   <p class="kicker">跨年夜</p>
   <h2>比羅夫 20:00 煙花,午夜再看一次</h2>
@@ -386,7 +227,7 @@
       <div class="price">HK$3,323 <small>純住宿，¥64,800</small></div>
       <ul>
         <li>雙床房連露台。位於富良野，到美瑛山丘約 40 分鐘。</li>
-        <li>19:00 至 20:00 自助 check-in，已和住宿商議好。要帶我們兩人的護照副本，留在房間或信箱。他們會在當天用電郵發送入住指引，所以要保持電郵可以收到。</li>
+        <li>19:00 起自助 check-in。villa 在 11月13日確認 20:00 後才到也沒問題。免費泊車，隨意停放。要帶我們兩人的護照副本，留在房間或信箱。他們會在當天用電郵發送入住指引，所以要保持電郵可以收到。</li>
         <li>12月11日（五）22:59（香港時間）前可免費取消，之後收 50%。</li>
         <li>地址 Gakuden Sanku 4746-21，電話 +81 167-56-7518。</li>
       </ul>
@@ -409,12 +250,12 @@
     <div class="card booked">
       <div class="ribbon">12月30日至1月1日 · 2晚</div>
       <div class="pics"><img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/834623449.jpg?k=3fe15b3f2647bd7adbc6866bfed0429231d64314ed6748bb4db47eb8d35f8d19&amp;o=" alt="My Ecolodge, exterior" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/227694549.jpg?k=7c73b4842c82144ba479f981629c3492a14fd851e9adf3b49569c65a1fd82063&amp;o=" alt="My Ecolodge, room" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/834616757.jpg?k=6ad8474219828783f6e4e36baf04c5d702576b5bc3727ef9d1bca2bdb6c3f2dd&amp;o=" alt="My Ecolodge, breakfast bar" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></div><h3>My Ecolodge, 俱知安</h3>
-      <div class="price">HK$4,109 <small>包早餐和晚餐，¥80,127</small></div>
+      <div class="price">HK$4,109 <small>包早餐和晚餐，¥80,127，已付款</small></div>
       <ul>
         <li>山景雙人房或雙床房。12月30日和 12月31日的晚餐已包，所以跨年夜的晚餐不用另外安排。</li>
-        <li>15:00 前不能 check-in，但可以寄存行李。櫃檯服務時間 08:00 至 22:00。免費泊車，亦有雪具存放。</li>
+        <li>15:00 前不能 check-in，但可以寄存行李。櫃檯服務時間 08:00 至 22:00。免費泊車，先到先得，停不到就告訴櫃檯。有雪具存放。櫃檯關門後，用房卡拍正門的黑色感應板就可以入內。</li>
         <li>提前 24小時通知，可免費 shuttle bus 到比羅夫，距離比羅夫滑雪場（Grand Hirafu）纜車站 1.3 km。</li>
-        <li>住宿會要求用 PayPal 付訂金來確保預訂。11月29日（日）22:59（香港時間）前可免費取消，之後收 50%。</li>
+        <li>11月27日已經在 Booking.com 全數付款。自助早餐 6:30 至 9:00。晚餐 18:00 至 20:30：check-in 時會收到晚餐券，想吃時拿到櫃枱就可以，不用預約。</li>
         <li>Kutchan Yamada 70-15，電話 +81 136-55-5556。</li>
       </ul>
       <a class="lnk" href="https://www.booking.com/hotel/jp/my-ecolodge-niseko.html" target="_blank" rel="noopener">Booking.com</a>
@@ -439,7 +280,7 @@
       <div class="price">HK$1,887 <small>純住宿，¥36,800</small></div>
       <ul>
         <li>中等雙人房，禁煙。自助早餐每位 ¥2,200，6:30 至 10:00。</li>
-        <li>塔式停車場每晚 ¥1,500，高度限制 2.00 m，先到先得，不能預留，出入時間 06:00 至 23:00。星期六會很早滿，所以 12:30 至 14:00 到達。</li>
+        <li>塔式停車場每晚 ¥1,500，高度限制 2.00 m，先到先得，不能預留，出入時間 06:00 至 23:00。星期六會很早滿，所以 12:30 至 14:00 到達。酒店在 11月17日確認：13:00 起泊車另收 ¥200 提早泊車費，check-in 前可以寄存行李；一般四驅車停得下，但有車頂架或車尾後備胎就未必。</li>
         <li>12月31日（四）22:59（香港時間）前可免費取消，之後收首晚房費（¥24,380）。</li>
         <li>Minami 9 Jo Nishi 5-1-1，電話 +81 11-530-6755。</li>
       </ul>
@@ -447,7 +288,7 @@
       <a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1" target="_blank" rel="noopener">地圖</a>
     </div>
   </div>
-  <p class="small">相片是從 Booking.com 引用的。價錢未有包括的住宿稅和溫泉稅，在櫃檯繳付。5 間合計：HK$14,950，其中 HK$2,687 已付款。</p>
+  <p class="small">相片是從 Booking.com 引用的。價錢未有包括的住宿稅和溫泉稅，在櫃檯繳付。5 間合計：HK$14,950，其中 HK$6,796 已付款（小樽和 Ecolodge）。</p>
 </section>
 <!-- ============ EAT ============ -->
 <section id="eat">
@@ -511,8 +352,8 @@
     <div class="tw"><table class="t">
       <thead><tr><th>類別</th><th>地點</th><th>貼士</th></tr></thead>
       <tbody>
-        <tr><td>晚餐，12月30日和 31日</td><td>My Ecolodge</td><td>已包。要問清楚用餐時間，也要問 12月31日晚能否安排在 19:00 前吃完的一節。</td></tr>
-        <tr><td>早餐</td><td>My Ecolodge</td><td>已包。12月31日 07:00 起（開始時間未經核實）。1月1日要問能否在 07:30 前吃。</td></tr>
+        <tr><td>晚餐，12月30日和 31日</td><td>My Ecolodge</td><td>已包。18:00 至 20:30，不用預約，拿 check-in 時收到的晚餐券去櫃枱。12月31日 18:00 一開門就去吃，20:00 煙花前吃完。</td></tr>
+        <tr><td>早餐</td><td>My Ecolodge</td><td>已包。自助早餐 6:30 至 9:00，1月1日 07:00 吃完，08:30 出發沒問題。</td></tr>
         <tr><td>山上午餐，12月31日</td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=NEST813%20%E3%83%8B%E3%82%BB%E3%82%B3%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">NEST813</a> <span class="jp">NEST813 ニセコ</span></td><td>在 Ace 纜車山頂，可看羊蹄山，11:00 至 16:00，每人約 ¥3,000 至 6,000。Backup：King Gondola 山腳的 Sanshoku，11:00 至 15:00。避開 11:45 至 13:30。</td></tr>
         <tr><td>暖身，12月31日</td><td>Powderhood，比羅夫</td><td>營業至 21:00。兩場煙花之間可以在這裡喝熱飲。</td></tr>
       </tbody>
@@ -594,9 +435,9 @@
       <div class="price">請看你的預訂確認 <small>確認電郵內沒有列明價錢</small></div>
       <ul>
         <li>無釘雪胎,禁煙車。車款沒有指定,所以 Standard 四驅可能是 compact SUV,也可能是轎車。</li>
-        <li>只是信用卡預授權,取車或還車時才會收費。</li>
+        <li>11月27日網上信用卡驗證失敗,所以改為取車時在櫃檯付款。預訂本身仍然有效,記得帶信用卡。</li>
         <li>預算內的總數沒有計算車費,因為電郵內沒有列明價錢。</li>
-        <li>Booking 上的航班編號打錯了。請改為 HX690 和 HX691,這樣航班延誤時他們才能追蹤。</li>
+        <li>Booking 上的航班編號已由租車公司改為 HX690 和 HX691,航班延誤時他們可以追蹤。</li>
       </ul>
     </div>
     <div class="card">
@@ -604,7 +445,7 @@
       <h3>板、保障和路費</h3>
       <ul>
         <li>今個冬天新千歲機場沒有任何租車公司提供放 snowboard 的車頂架。兩個 board bag 可能放不進 Standard 級別的車,詳見「待決定」。</li>
-        <li>取車時要一張 ETC 卡,這樣我們就不用在收費站停車。路費在還車時結算。其他公司收費約 ¥550。</li>
+        <li>ETC 卡已經跟 booking 一起安排好,不用在收費站停車。路費在還車時結算。車上有雪掃。不提供雪鏈,租車公司也不建議在北海道給雪胎加雪鏈。</li>
         <li>請確認你的保障包括 NOC 保障:基本保障下,如果車滑進雪堆,仍要自付 ¥20,000 至 ¥50,000。</li>
         <li>不用買 4 日的北海道高速公路通行證(¥7,700)。最划算的時段 1月1日至4日,也只是省約 ¥190 至 290。</li>
       </ul>
@@ -669,7 +510,7 @@
     <thead><tr><th>項目</th><th>備註</th><th class="num">港幣，兩人</th></tr></thead>
     <tbody>
       <tr><td>機票 <span class="paid">已付</span></td><td>HX690 和 HX691，Value 票價，已包行李和座位</td><td class="num">13,734</td></tr>
-      <tr><td>住宿，9晚</td><td>富良野 HK$3,323，小樽 HK$2,687（已付），Ecolodge HK$4,109，洞爺湖 HK$2,944，札幌 HK$1,887。其中3晚包半膳。</td><td class="num">14,950</td></tr>
+      <tr><td>住宿，9晚</td><td>富良野 HK$3,323，小樽 HK$2,687（已付），Ecolodge HK$4,109（已付），洞爺湖 HK$2,944，札幌 HK$1,887。其中3晚包半膳。</td><td class="num">14,950</td></tr>
       <tr><td>租車，9日</td><td>Nippon Rent-A-Car。確認電郵沒有列明價錢，所以未計入總數。</td><td class="num">請看你的預約</td></tr>
       <tr><td>Lift pass</td><td>二世古 1-day All Mountain pass 加札幌手稻一日票，我們兩人，每人一張二世古 key card。較高的價錢是櫃檯價。</td><td class="num">2,267 至 2,441</td></tr>
       <tr><td>租借裝備，2日</td><td>如果用自己的裝備就是 0。Board 和雪靴約 HK$1,795，連外套和雪褲的全套約 HK$3,118。</td><td class="num">0 至 3,118</td></tr>
@@ -689,14 +530,14 @@
 
   <p class="grp">這個星期</p>
   <ul class="check">
-    <li><input type="checkbox" id="c1"><label for="c1"><span class="w">Orizushi,12月28日(一),19:00 場次</span><span class="when">現在</span><span class="d">在 Tabelog 網上 book。吧枱座位要打電話。共 16 個座位。</span></label></li>
+    <li data-done><input type="checkbox" id="c1"><label for="c1"><span class="w">Orizushi,12月28日(一),19:00 場次</span><span class="when">已完成</span><span class="d">已在 Tabelog book 好:19:00,2 位,坐枱。</span></label></li>
     <li><input type="checkbox" id="c2"><label for="c2"><span class="w">Hamatani,12月29日(二)</span><span class="when">現在</span><span class="d">在 Tabelog book。Backup:政壽司本店的網上表格。</span></label></li>
-    <li><input type="checkbox" id="c3"><label for="c3"><span class="w">傳訊息給 Furano Mount Villa,問可否遲一點 check-in</span><span class="when">現在</span><span class="d">問自助 check-in 可否到 21:00 或 22:00,另外問泊車和入門密碼。我們大約 19:40 至 19:55 到。</span></label></li>
-    <li><input type="checkbox" id="c4"><label for="c4"><span class="w">傳訊息給 My Ecolodge</span><span class="when">現在</span><span class="d">我們會在下午到,不是 11:00 至 12:00。要問 12月30日和12月31日的晚餐時間、1月1日早餐在 07:30 前、一個車位、22:00 後的遲到入門密碼,以及提前 24 小時通知的 shuttle bus。</span></label></li>
-    <li><input type="checkbox" id="c5"><label for="c5"><span class="w">收到通知後,繳付 My Ecolodge 的 PayPal 訂金</span><span class="when">收到電郵時</span><span class="d">繳了才能確保 booking。要留意收件箱。</span></label></li>
-    <li><input type="checkbox" id="c6"><label for="c6"><span class="w">更正租車 booking 上的航班編號</span><span class="when">這個星期</span><span class="d">當時輸入錯了。要改為 HX690 和 HX691。</span></label></li>
-    <li><input type="checkbox" id="c7"><label for="c7"><span class="w">Toya Kohan Tei:紋身規定、1月1日的晚餐時間、提早到達</span><span class="when">11月下旬或12月初</span><span class="d">電話 0570-026571,接待處 10:00 至 17:00。如果 18:00 後才到,他們希望我們打電話通知。</span></label></li>
-    <li><input type="checkbox" id="c8"><label for="c8"><span class="w">UNWIND Otaru:問 17:30 到達和車位的安排</span><span class="when">這個星期</span><span class="d">我們在那裡的特別要求已經發出,但還沒有確認。</span></label></li>
+    <li data-done><input type="checkbox" id="c3"><label for="c3"><span class="w">傳訊息給 Furano Mount Villa,問可否遲一點 check-in</span><span class="when">已完成</span><span class="d">11月13日回覆:20:00 後到也可以,免費隨意泊車,入住指引當天用電郵發送。</span></label></li>
+    <li data-done><input type="checkbox" id="c4"><label for="c4"><span class="w">傳訊息給 My Ecolodge</span><span class="when">已完成</span><span class="d">11月14日和18日回覆:晚餐 18:00 至 20:30 憑券、早餐 6:30 至 9:00、泊車先到先得、櫃檯關門後用房卡開正門。shuttle bus 仍要提前 24 小時預約。</span></label></li>
+    <li data-done><input type="checkbox" id="c5"><label for="c5"><span class="w">繳付 My Ecolodge 房費</span><span class="when">已完成</span><span class="d">11月27日已經在 Booking.com 全數付款,不用 PayPal。</span></label></li>
+    <li data-done><input type="checkbox" id="c6"><label for="c6"><span class="w">更正租車 booking 上的航班編號</span><span class="when">已完成</span><span class="d">租車公司已改為 HX690 和 HX691。</span></label></li>
+    <li><input type="checkbox" id="c7"><label for="c7"><span class="w">Toya Kohan Tei:紋身規定、1月1日的晚餐時間、提早到達</span><span class="when">現在追問</span><span class="d">11月13日已在 Booking.com 傳訊息,還未回覆。電話 0570-026571,接待處 10:00 至 17:00。如果 18:00 後才到,他們希望我們打電話通知。</span></label></li>
+    <li data-done><input type="checkbox" id="c8"><label for="c8"><span class="w">UNWIND Otaru:問 17:30 到達和車位的安排</span><span class="when">略過</span><span class="d">酒店 FAQ 寫明不能預留車位,所以沒有傳訊息。</span></label></li>
     <li><input type="checkbox" id="c9"><label for="c9"><span class="w">查看國際車牌的簽發日期</span><span class="when">今天</span><span class="d">車牌自簽發起一年有效,1月4日時必須仍然有效。如果不是,出發前要到交通事務局續期。</span></label></li>
   </ul>
 
@@ -711,7 +552,7 @@
 
   <p class="grp">取消期限,以香港時間計</p>
   <ul class="plain cancel">
-    <li><b>11月29日(日)22:59:</b>My Ecolodge。之後收 50%。</li>
+    <li><b>11月29日(日)22:59:</b>My Ecolodge。已過,住宿已付款。</li>
     <li><b>12月11日(五)22:59:</b>Furano Mount Villa。之後收 50%,12月27日起收全額。</li>
     <li><b>12月19日(六):</b>Nippon Rent-A-Car,最後的免費取消日。12月20日(日)起收費。</li>
     <li><b>12月24日(四)22:59:</b>Toya Kohan Tei。之後收 100%。</li>
@@ -773,7 +614,189 @@
       <li>住宿相片：Booking.com 房源相簿，圖片直接連結自該處</li>
     </ul>
   </details>
-</section><footer class="foot">よいお年を · 路線 v6 · 更新於 2026年11月5日 · 價錢會變動，付款前請再確認<br>中英文版路線相同</footer>
+</section></div>
+
+<section class="tabpane daypane" id="day-1226" data-iso="2026-12-26" role="tabpanel" aria-labelledby="tab-1226" hidden style="--c:var(--c-move)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">旅</i>第 1 天</span>
+      <span class="ddate">12月26日（六）</span>
+      <h2>抵達、取車、夜間駕車到富良野</h2>
+      <span class="dbase">住宿：Furano Mount Villa</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">☁ 天氣預報 · 富良野</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Snowing_Shin-Chitose_Airport_20090220.JPG/960px-Snowing_Shin-Chitose_Airport_20090220.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="新千歲機場的雪" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>新千歲機場的雪</figcaption></figure><figure class="pola p1"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Furano_ski.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="富良野的雪山" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>富良野的雪山</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Furano_20170101083745_%2832085577721%29.jpg/960px-Furano_20170101083745_%2832085577721%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="冬天的富良野" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>冬天的富良野</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1226-0"><span class="tm">14:20</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">抵達。兩個航廈之間的 3F 連接通道部分封閉，直到 2027 年 6 月左右，所以要多預留 10 分鐘。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1226-1"><span class="tm">16:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">在 Nippon Rent-A-Car 取車，檢查雪胎。預留 20 至 40 分鐘。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1226-2"><span class="tm">17:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">出發。約 19:40 至 19:55 到達。villa 已確認 20:00 後才 check-in 也沒問題，不用趕。天色由 16:05 起變黑，所以要慢慢開。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>取車前在機場吃晚餐：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E5%87%A6%20%E3%81%8D%E3%81%8F%E3%82%88%E9%A3%9F%E5%A0%82%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%BA%97%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">Kikuyo Shokudo</a> 海鮮丼，11:00 至 20:30，國內線 3F。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B5%B7%E8%80%81%E5%96%84%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">Ebizen</a> 天婦羅丼，營業至 19:30。</div></div><div class="mcard"><b>駕車：</b><div>127 km，平時 1 小時 51 分，冬天約 2 小時 25 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  <details class="why"><summary>如果出了狀況</summary><div>道東自動車道遇到下雪或封路：在千歲惠庭 JCT 之前改走瀧川路線。趕不及 check-in：沒關係，villa 已確認 20:00 後 check-in 也可以。還是肚餓：Lawson Wakamatsu-cho 24 小時營業（未核實）。Plan B 晚餐：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%94%AF%E6%88%91%E7%8B%AC%E5%B0%8A%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Yuiga Dokuson</a>，星期六 11:00 至 21:00，last order 20:30，只收現金。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Snowing_Shin-Chitose_Airport_20090220.JPG" target="_blank" rel="noopener">新千歲機場的雪</a> 攝 aokomoriuta（青子守歌）, CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Furano_ski.jpg" target="_blank" rel="noopener">富良野的雪山</a> 攝 E-190, CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Furano_20170101083745_(32085577721).jpg" target="_blank" rel="noopener">冬天的富良野</a> 攝 inunami, CC BY 2.0.</p>
+  <nav class="dnav"><a class="dprev" href="#overview">← 總覽</a><a class="dnext" href="#day-1227">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-1227" data-iso="2026-12-27" role="tabpanel" aria-labelledby="tab-1227" hidden style="--c:var(--c-onsen)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">湯</i>第 2 天</span>
+      <span class="ddate">12月27日（日）</span>
+      <h2>美瑛山丘、藍色瀑布、泡溫泉、白金青池點燈</h2>
+      <span class="dbase">美瑛一日遊 · 住宿：富良野</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0&amp;waypoints=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%7C%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">☁ 天氣預報 · 美瑛</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Tree_of_Ken%26Mary.jpg/960px-Tree_of_Ken%26Mary.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="Ken &amp; Mary 之樹" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>Ken &amp; Mary 之樹</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_Christmas-tree_called_in_Biei%2C_Hokkaidou_-_panoramio.jpg/960px-The_Christmas-tree_called_in_Biei%2C_Hokkaidou_-_panoramio.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="美瑛的聖誕樹之木" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>美瑛的聖誕樹之木</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Shirogane_Blue_Pond_by_night%2C_April_2023_08.jpg/960px-Shirogane_Blue_Pond_by_night%2C_April_2023_08.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="白金青池夜間點燈" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>白金青池夜間點燈</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1227-0"><span class="tm">09:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">離開 villa。約 10:20 到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">Ken &amp; Mary 之樹</a>一帶的拼布之路 (Patchwork Road) 看雪景，聖誕樹之木和親子之木都在附近。田地是私人農地，只可以在路邊拍照。冬天有些小路沒有剷雪，只走已清理的路。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%20%E7%BE%8E%E7%91%9B&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1227-1"><span class="tm">11:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">在美瑛市區吃午餐，車程 5 分鐘。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1227-2"><span class="tm">12:45</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">趁天光去<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">白鬚瀑布</a>，下面的河水仍然是藍色。泊在白金觀光中心的免費停車場。步道結冰，要小心。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D%20%E7%BE%8E%E7%91%9B&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1227-3"><span class="tm">13:15 至 15:45</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">在白金溫泉泡日歸湯：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A3%AE%E3%81%AE%E9%9B%AB%20RIN%20%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">森の雫 RIN</a>（即以前的大雪山白金觀光酒店），約 ¥1,200，11:00 至 21:00；或者<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B9%AF%E5%85%83%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89%E3%83%9B%E3%83%86%E3%83%AB%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">湯元白金溫泉酒店</a>，約 ¥1,200，營業時間未確認。兩個價錢都來自資訊網站，12月中再確認。有紋身的話，可能有限制。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%A3%AE%E3%81%AE%E9%9B%AB%20RIN%20%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89%20%E7%BE%8E%E7%91%9B&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1227-4"><span class="tm">16:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">白金青池</a>點燈，16:30 至 21:00，免費，泊車 ¥1,000。16:30 至 18:00 最多人，天氣差會取消。池面已結冰，看到的是雪地上的燈光，不是藍色池水。瀑布也亮燈到 21:00，想再看一次可以順路去。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0%20%E7%BE%8E%E7%91%9B&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1227-5"><span class="tm">17:45</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">摸黑開車回 villa。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B4%8B%E9%A3%9F%E3%81%A8Cafe%20%E3%81%98%E3%82%85%E3%82%93%E3%81%BA%E3%81%84%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">Junpei</a>，炸蝦丼，午市約 11:00 至 15:00，賣完即止；休息日和新年營業時間未確認，電話 0166-92-1028。Backup 是<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%BE%8E%E7%91%9B%E9%81%B8%E6%9E%9C%20%E7%BE%8E%E7%91%9B" target="_blank" rel="noopener">美瑛選果</a>市場，去年 12月27日有開。約 19:00 晚餐在 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%94%AF%E6%88%91%E7%8B%AC%E5%B0%8A%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Yuiga Dokuson</a>，香腸咖喱 ¥1,550（HK$79），星期日營業至 21:00，last order 20:30，只收現金，不用 book。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8F%E3%81%BE%E3%81%92%E3%82%89%20%E5%AF%8C%E8%89%AF%E9%87%8E" target="_blank" rel="noopener">Kumagera</a>，星期日有營業，last order 21:00，新年期間不接受預約。</div></div><div class="mcard"><b>駕車：</b><div>villa 到 Ken &amp; Mary 之樹 36 公里，平常 39 分鐘，冬季約 55 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>再到白鬚瀑布 22 公里，平常 25 分鐘，冬季約 35 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8&amp;destination=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>瀑布到白金青池 3.3 公里，平常 5 分鐘，冬季約 10 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>白金青池回 villa，同一條路 36 公里，平常 42 分鐘，冬季約 55 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E7%99%BD%E9%87%91%E9%9D%92%E3%81%84%E6%B1%A0&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  <details class="why"><summary>為甚麼不在富良野滑雪？</summary><div>我們把 snowboard 日改到 1月3日（日）的札幌手稻滑雪場，讓美瑛有完整的一天。現在不用買富良野的 lift pass。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Tree_of_Ken%26Mary.jpg" target="_blank" rel="noopener">Ken &amp; Mary 之樹</a> 攝 TOKUMI, free use; <a href="https://commons.wikimedia.org/wiki/File:The_Christmas-tree_called_in_Biei,_Hokkaidou_-_panoramio.jpg" target="_blank" rel="noopener">美瑛的聖誕樹之木</a> 攝 oyakata, CC BY 3.0; <a href="https://commons.wikimedia.org/wiki/File:Shirogane_Blue_Pond_by_night,_April_2023_08.jpg" target="_blank" rel="noopener">白金青池夜間點燈</a> 攝 Calistemon, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1226">← 前一天</a><a class="dnext" href="#day-1228">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-1228" data-iso="2026-12-28" role="tabpanel" aria-labelledby="tab-1228" hidden style="--c:var(--c-move)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">旅</i>第 3 天</span>
+      <span class="ddate">12月28日（一）</span>
+      <h2>到動物園看企鵝，然後去小樽</h2>
+      <span class="dbase">住宿：UNWIND Otaru</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;waypoints=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">☁ 天氣預報 · 小樽</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Asahiyama_zoo_Penguin.jpg/960px-Asahiyama_zoo_Penguin.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="旭山動物園企鵝散步" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>旭山動物園企鵝散步</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Asahiyama_zoo_Penguin_02.jpg/960px-Asahiyama_zoo_Penguin_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="旭山動物園的企鵝" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>旭山動物園的企鵝</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Otaru_Canal_Night.jpg/960px-Otaru_Canal_Night.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="小樽運河夜景" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>小樽運河夜景</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1228-0"><span class="tm">07:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">早餐，08:45 出發。約 10:10 到動物園，10:30 開門，15:30 關門（最後入場 15:00）。12月30日至1月1日休園。成人門票 ¥1,000，在門口購買。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1228-1"><span class="tm">·</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">如果已經開始，約 11:00 看企鵝散步。2026-27 年度的開始日期還未公布，所以 12 月中要再查。之後看海豹、北極熊、小熊貓和猴山。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1228-2"><span class="tm">13:15</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">離開動物園去吃午餐，14:15 上路，17:15 至 17:30 到小樽。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1228-3"><span class="tm">18:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">看小樽運河燈光，從酒店步行 4 分鐘，亮燈到 22:30。晚餐 19:00。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>早餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%A9%E3%82%A6%E3%83%B3%E3%82%B8%20%E3%82%A8%E3%83%99%E3%83%AB%E3%82%B5%20%E5%AF%8C%E8%89%AF%E9%87%8E%20Hostel%20TOMAR" target="_blank" rel="noopener">EVELSA</a> ¥1,100，backup 是 Seicomart 或 Lawson。午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%82%E3%81%95%E3%81%B2%E3%81%8B%E3%82%8F%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%9D%91%20%E6%97%AD%E5%B7%9D" target="_blank" rel="noopener">旭川拉麵村</a>，Aoba 醬油拉麵約 ¥950，backup 是同一個大廳的 Baikoken 或 Santoka。晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E3%81%8A%E3%82%8A%E9%AE%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">小樽おり鮨</a> 19:00 入座，¥6,000 至 7,999，已 book。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8B%A5%E9%B6%8F%E6%99%82%E4%BB%A3%20%E3%81%AA%E3%82%8B%E3%81%A8%20%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">若雞時代 なると</a>炸雞（zangi），不用 book。</div></div><div class="mcard"><b>駕車：</b><div>58 km，平時 1 小時 05 分，冬天約 1 小時 25 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82%E5%AD%A6%E7%94%B0%E4%B8%89%E5%8C%BA4746-21&amp;destination=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>之後 185 km，平時 2 小時 21 分，冬天約 3 小時 05 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%97%AD%E5%B1%B1%E5%8B%95%E7%89%A9%E5%9C%92&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;travelmode=driving" target="_blank" rel="noopener">路線</a> 事先要加油。</div></div></div>
+  <details class="why"><summary>動物園與泊車備註</summary><div>停在正門，約有 200 個免費車位，而且最快滿；東門約有 300 個免費車位。不去 Cheese Factory 才趕得及 11:00 的企鵝散步。後備午餐：動物園 Central Shokudo 12:15，14:00 離開。酒店泊車有 5 個車位，¥1,500，先到先得。Backup 是 Tourist Parking No.1 或 No.2，上限 ¥1,000。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_Penguin.jpg" target="_blank" rel="noopener">旭山動物園企鵝散步</a> 攝 欅 (Keyaki), CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Asahiyama_zoo_Penguin_02.jpg" target="_blank" rel="noopener">旭山動物園的企鵝</a> 攝 欅 (Keyaki), CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Otaru_Canal_Night.jpg" target="_blank" rel="noopener">小樽運河夜景</a> 攝 Haha169, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1227">← 前一天</a><a class="dnext" href="#day-1229">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-1229" data-iso="2026-12-29" role="tabpanel" aria-labelledby="tab-1229" hidden style="--c:var(--c-city)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">食</i>第 4 天</span>
+      <span class="ddate">12月29日（二）</span>
+      <h2>小樽full day，天狗山看夜景</h2>
+      <span class="dbase">住宿：UNWIND Otaru</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">☁ 天氣預報 · 小樽</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sakaimachi_street_Otaru_Hokkaido12s3.jpg/960px-Sakaimachi_street_Otaru_Hokkaido12s3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="小樽堺町通" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>小樽堺町通</figcaption></figure><figure class="pola p1"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Otaru_Snow_Story_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="小樽運河的雪夜燈光" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>小樽運河的雪夜燈光</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Otaru-Tenguyama_20220625_P4.jpg/960px-Otaru-Tenguyama_20220625_P4.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="天狗山看小樽" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>天狗山看小樽</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1229-0"><span class="tm">08:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">酒店早餐，7:30 至 10:00。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1229-1"><span class="tm">可選 10:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">小樽水族館</a>，冬季 10:00 至 16:00，¥1,300，企鵝散步 11:30、12:40、13:30 和 14:40，免費泊車。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%81%8A%E3%81%9F%E3%82%8B%E6%B0%B4%E6%97%8F%E9%A4%A8%20%E5%B0%8F%E6%A8%BD&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1229-2"><span class="tm">15:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E6%B4%8B%E8%8F%93%E5%AD%90%E8%88%97%E3%83%AB%E3%82%BF%E3%82%AA%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">LeTAO 本店</a> Double Fromage cafe，last order 17:30，到達時領取排隊票。之前可選：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%97%A7%E9%9D%92%E5%B1%B1%E5%88%A5%E9%82%B8%20%E5%B0%8F%E6%A8%BD%E8%B2%B4%E8%B3%93%E9%A4%A8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Old Aoyama Villa</a>，¥1,100，開放到 15:00。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B0%8F%E6%A8%BD%E6%B4%8B%E8%8F%93%E5%AD%90%E8%88%97%E3%83%AB%E3%82%BF%E3%82%AA%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1229-3"><span class="tm">16:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">天狗山纜車</a>，日落約 16:10，來回 ¥2,000。最後一班上山 19:48，最後一班下山 20:00。大風可能停開。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4%20%E5%B0%8F%E6%A8%BD&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐 12:30 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B0%91%E5%AE%BF%20%E9%9D%92%E5%A1%9A%E9%A3%9F%E5%A0%82%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Aotsuka Shokudo</a> 鯡魚丼，只收現金，營業時間不確定：致電 0134-22-8034。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B0%8F%E6%A8%BD%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">三角市場</a>海鮮丼，6:00 至 17:00。晚餐 18:30 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%97%E5%87%A6%E6%B5%9C%E8%B0%B7%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Sushi-dokoro Hamatani</a>，¥10,000 至 14,999，已 book。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8A%E3%81%9F%E3%82%8B%E6%94%BF%E5%AF%BF%E5%8F%B8%20%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">政壽司本店</a>，¥5,000 至 5,999。</div></div><div class="mcard"><b>駕車：</b><div>酒店到天狗山 3.4 km，平時 8 分鐘，冬天約 15 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Sakaimachi_street_Otaru_Hokkaido12s3.jpg" target="_blank" rel="noopener">小樽堺町通</a> 攝 663highland, CC BY 2.5; <a href="https://commons.wikimedia.org/wiki/File:Otaru_Snow_Story_01.jpg" target="_blank" rel="noopener">小樽運河的雪夜燈光</a> 攝 逃亡者, Public domain; <a href="https://commons.wikimedia.org/wiki/File:Otaru-Tenguyama_20220625_P4.jpg" target="_blank" rel="noopener">天狗山看小樽</a> 攝 皓月旗, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1228">← 前一天</a><a class="dnext" href="#day-1230">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-1230" data-iso="2026-12-30" role="tabpanel" aria-labelledby="tab-1230" hidden style="--c:var(--c-move)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">旅</i>第 5 天</span>
+      <span class="ddate">12月30日（三）</span>
+      <h2>在小樽玩半天，然後去二世古</h2>
+      <span class="dbase">住宿：My Ecolodge，俱知安</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E5%80%B6%E7%9F%A5%E5%AE%89" target="_blank" rel="noopener">☁ 天氣預報 · 倶知安</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Yotei-zan-from-hirafu.jpg/960px-Yotei-zan-from-hirafu.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="從比羅夫看羊蹄山" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>從比羅夫看羊蹄山</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Otaru_Snow_Light_Path_2013_-_panoramio.jpg/960px-Otaru_Snow_Light_Path_2013_-_panoramio.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="雪夜的小樽" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>雪夜的小樽</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Niseko_Mt.Resort_Grand_Hirafu.JPG/960px-Niseko_Mt.Resort_Grand_Hirafu.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="二世古比羅夫" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>二世古比羅夫</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1230-0"><span class="tm">09:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">逛堺町通：<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%8B%E3%81%BE%E6%A0%84%20%E5%B7%A5%E5%A0%B4%E7%9B%B4%E5%A3%B2%E5%BA%97%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Kamaei 工場直營店</a>熱辣辣的魚肉卷（9:00 至 18:00）、音樂盒堂本館（免費）、日間的運河。11:00 前 check-out。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%81%8B%E3%81%BE%E6%A0%84%20%E5%B7%A5%E5%A0%B4%E7%9B%B4%E5%A3%B2%E5%BA%97%20%E5%B0%8F%E6%A8%BD&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1230-1"><span class="tm">11:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">提早吃午餐。星期三大部分壽司店休息，所以我們吃海鮮丼。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1230-2"><span class="tm">12:45</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">加油出發。約 14:30 至 15:00 到 lodge。15:00 起可以 check-in，也提供行李寄存。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1230-3"><span class="tm">晚上</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">Lodge 包晚餐，18:00 至 20:30。拿 check-in 時收到的晚餐券去櫃枱，不用預約。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐 11:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E3%81%AE%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E5%B1%8B%20%E6%BB%9D%E6%B3%A2%E9%A3%9F%E5%A0%82%20%E5%B0%8F%E6%A8%BD%E4%B8%89%E8%A7%92%E5%B8%82%E5%A0%B4" target="_blank" rel="noopener">Takinami Shokudo</a>，海鮮丼 ¥3,000 至 3,999，只收現金，派籌排隊，所以 11:00 要到。Backup <a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AD%9A%E7%9C%9F%20%E5%AF%BF%E5%8F%B8%20%E5%B0%8F%E6%A8%BD" target="_blank" rel="noopener">Uomasa</a> 壽司午餐 12:00 至 14:00，星期日休息。</div></div><div class="mcard"><b>駕車：</b><div>67 km，平時 1 小時 15 分，冬天約 1 小時 40 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E8%89%B2%E5%86%851%E4%B8%81%E7%9B%AE8-25&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  <details class="why"><summary>今晚要租裝備嗎？</summary><div>如果在二世古租，比羅夫坂的 Niseko Sports 營業到 20:30。如果店方容許，今晚可以先取板（未核實）。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Yotei-zan-from-hirafu.jpg" target="_blank" rel="noopener">從比羅夫看羊蹄山</a> 攝 Oga, CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Otaru_Snow_Light_Path_2013_-_panoramio.jpg" target="_blank" rel="noopener">雪夜的小樽</a> 攝 t-konno, CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Niseko_Mt.Resort_Grand_Hirafu.JPG" target="_blank" rel="noopener">二世古比羅夫</a> 攝 wakimasa, Public domain.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1229">← 前一天</a><a class="dnext" href="#day-1231">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-1231" data-iso="2026-12-31" role="tabpanel" aria-labelledby="tab-1231" hidden style="--c:var(--c-nye)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">祝</i>第 6 天</span>
+      <span class="ddate">12月31日（四）</span>
+      <h2>滑一整天，看兩次煙花</h2>
+      <span class="dbase">snowboard 日 2 · 跨年夜 · 住宿：二世古</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E3%83%8B%E3%82%BB%E3%82%B3%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">☁ 天氣預報 · ニセコ</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Niseko_United_Ski_Resort_in_Hokkaido_Japan.jpg/960px-Niseko_United_Ski_Resort_in_Hokkaido_Japan.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="二世古的雪道" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>二世古的雪道</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/NISEKO_HIRAFU_Area_BASE.jpg/960px-NISEKO_HIRAFU_Area_BASE.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="比羅夫山腳的晚上" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>比羅夫山腳的晚上</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Y%C5%8Dtei_and_Mount_Niseko-Annupuri.jpg/960px-Mount_Y%C5%8Dtei_and_Mount_Niseko-Annupuri.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="羊蹄山和二世古安努普利" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>羊蹄山和二世古安努普利</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="1231-0"><span class="tm">07:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">Lodge 早餐，然後坐 lodge 的 shuttle bus 到比羅夫山腳，1.3 km。要提前 24 小時預約 shuttle bus。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1231-1"><span class="tm">08:30 至 16:15</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">滑比羅夫和花園，想的話也可以滑二世古村或安努普利。1 日 All Mountain pass。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1231-2"><span class="tm">18:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">在 lodge 晚餐，已包。18:00 才開始，不用預約，一開門就去，大約 19:00 吃完。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="1231-3"><span class="tm">20:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">比羅夫煙花，然後 23:30 太鼓表演和 23:59 二世古村煙花。完整時間表見跨年夜部分。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐約 11:15 在 <a href="https://www.google.com/maps/search/?api=1&amp;query=NEST813%20%E3%83%8B%E3%82%BB%E3%82%B3%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">NEST813</a>，Ace 纜車山頂，可以看到羊蹄山景色，11:00 至 16:00，約 ¥3,000 至 6,000。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E8%89%B2%20%E3%83%8B%E3%82%BB%E3%82%B3%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%BB%E3%83%92%E3%83%A9%E3%83%95%20%E3%83%8B%E3%82%BB%E3%82%B3" target="_blank" rel="noopener">Sanshoku</a>，King 纜車山腳，11:00 至 15:00。避開 11:45 至 13:30。</div></div><div class="mcard"><b>駕車：</b><div>lodge 到二世古村 9.3 km，平時 13 分鐘，冬天約 20 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E3%83%92%E3%83%AB%E3%83%88%E3%83%B3%E3%83%8B%E3%82%BB%E3%82%B3%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>負責駕駛的人今晚不喝酒，因為 1月1日 08:30 就要出發。</div></div></div>
+  
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Niseko_United_Ski_Resort_in_Hokkaido_Japan.jpg" target="_blank" rel="noopener">二世古的雪道</a> 攝 Alisterio1010, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:NISEKO_HIRAFU_Area_BASE.jpg" target="_blank" rel="noopener">比羅夫山腳的晚上</a> 攝 MIKI Yoshihito, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Mount_Y%C5%8Dtei_and_Mount_Niseko-Annupuri.jpg" target="_blank" rel="noopener">羊蹄山和二世古安努普利</a> 攝 ShakyIsles, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1230">← 前一天</a><a class="dnext" href="#day-0101">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-0101" data-iso="2027-01-01" role="tabpanel" aria-labelledby="tab-0101" hidden style="--c:var(--c-onsen)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">湯</i>第 7 天</span>
+      <span class="ddate">1月1日（五）</span>
+      <h2>地獄谷，然後去看到湖景的溫泉</h2>
+      <span class="dbase">住宿：Toya Kohan Tei，洞爺湖</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;waypoints=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E6%B4%9E%E7%88%BA%E6%B9%96" target="_blank" rel="noopener">☁ 天氣預報 · 洞爺湖</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_10.jpg/960px-Jigokudani_%28Hell_Valley%29%2C_Noboribetsu_Onsen%2C_Hokkaido%2C_April_2023_10.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="登別地獄谷" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>登別地獄谷</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Toya_20161230141644_%2832085343181%29.jpg/960px-Toya_20161230141644_%2832085343181%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="冬天的洞爺湖" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>冬天的洞爺湖</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Lake_Toya_20140808.jpg/960px-Lake_Toya_20140808.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="洞爺湖和中島" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>洞爺湖和中島</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="0101-0"><span class="tm">07:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">早餐，check-out，買飯糰以防萬一。08:30 出發。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0101-1"><span class="tm">約 10:40</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">登別地獄谷</a>：免費，24 小時開放，停車場 ¥500，步行 3 至 5 分鐘進入。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0101-2"><span class="tm">11:00 至 12:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">泉源公園新年搗年糕，2026 年有免費清酒和紅豆湯（shiruko）。2027 年的時間還未公布，所以這是去年的時間。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0101-3"><span class="tm">13:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">離開。最遲 13:45 要離開登別。約 14:10 到洞爺，在 15:00 check-in 之前：沿湖邊散步和去洞爺湖神社。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0101-4"><span class="tm">15:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">Check-in，在 16:08 日落前去 9 樓泡湯。約 18:00 吃 buffet 晚餐。燈飾隧道 17:00 至 22:00。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐 12:00 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B8%A9%E6%B3%89%E5%B8%82%E5%A0%B4%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">Onsen Ichiba</a>，海鮮丼和閻魔炒麵，1月1日是否營業未核實。Backup 是第一滝本館的 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%9D%E3%81%B0%E5%87%A6%20%E3%81%84%E3%81%A7%E3%82%86%E3%81%9D%E3%81%B0%20%E7%AC%AC%E4%B8%80%E6%BB%9D%E6%9C%AC%E9%A4%A8%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89" target="_blank" rel="noopener">Ideyu Soba</a>，11:30 至 14:00，星期四休息。第三選擇 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%91%B3%E3%81%AE%E5%A4%A7%E7%8E%8B%20%E7%99%BB%E5%88%A5%E6%B8%A9%E6%B3%89%E5%BA%97%20%E7%99%BB%E5%88%A5" target="_blank" rel="noopener">Aji no Daio</a> 拉麵 ¥900。</div></div><div class="mcard"><b>駕車：</b><div>103 km，平時 1 小時 38 分，冬天約 2 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E5%80%B6%E7%9F%A5%E5%AE%89%E7%94%BA%E5%AD%97%E5%B1%B1%E7%94%B070-15&amp;destination=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>之後 55 km，平時 51 分鐘，冬天約 1 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E7%99%BB%E5%88%A5%E5%9C%B0%E7%8D%84%E8%B0%B7&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;travelmode=driving" target="_blank" rel="noopener">路線</a> 每程路費約 ¥1,450。</div></div></div>
+  <details class="why"><summary>為甚麼不去大湯沼？</summary><div>大湯沼的停車場和道路由 11 月下旬到 4 月下旬封閉。冬天只有地獄谷和經 Sekisuitei 入口進入的足湯開放。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Jigokudani_(Hell_Valley),_Noboribetsu_Onsen,_Hokkaido,_April_2023_10.jpg" target="_blank" rel="noopener">登別地獄谷</a> 攝 Calistemon, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Toya_20161230141644_(32085343181).jpg" target="_blank" rel="noopener">冬天的洞爺湖</a> 攝 inunami, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Lake_Toya_20140808.jpg" target="_blank" rel="noopener">洞爺湖和中島</a> 攝 Suicasmo, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-1231">← 前一天</a><a class="dnext" href="#day-0102">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-0102" data-iso="2027-01-02" role="tabpanel" aria-labelledby="tab-0102" hidden style="--c:var(--c-move)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">旅</i>第 8 天</span>
+      <span class="ddate">1月2日（六）</span>
+      <h2>有珠山纜車，回札幌，新年參拜</h2>
+      <span class="dbase">住宿：Daiwa Roynet，札幌</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;waypoints=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">☁ 天氣預報 · 札幌</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan01s3.jpg/960px-130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan01s3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="有珠山纜車" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>有珠山纜車</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%EF%BC%88Hokkaido_Shrine%EF%BC%89_-_panoramio_%283%29.jpg/960px-%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%EF%BC%88Hokkaido_Shrine%EF%BC%89_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="北海道神宮" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>北海道神宮</figcaption></figure><figure class="pola p2"><img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Susukino_at_night.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" alt="薄野夜景" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>薄野夜景</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="0102-0"><span class="tm">07:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">早餐，約 08:40 check-out。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0102-1"><span class="tm">09:00 至 10:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx"><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%A3%AE%E7%9E%A5" target="_blank" rel="noopener">有珠山纜車</a>：單程 6 分鐘，先到湖景觀景台，再步行 7 至 10 分鐘到火山口觀景點。來回 ¥2,000，泊車 ¥500。12月營業時間是 9:00 至 16:00；2027年1月的時間未公布（去年 1月1日至11日有開），12月中再確認。山頂有雲的話就不去。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%A3%AE%E7%9E%A5&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0102-2"><span class="tm">10:15</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">出發。預設走高速公路，路費約 ¥4,080。只有在 08:00 的路面鏡頭顯示中山峠暢通時，才走國道230號。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0102-3"><span class="tm">約 13:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">到達。酒店塔樓停車場每晚 ¥1,500，13:00 起泊車另加 ¥200，先到先得，星期六很早就滿。check-in 前可以把行李寄存在櫃檯。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0102-4"><span class="tm">14:30 至 16:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">北海道神宮</a>新年參拜，神門 6:00 至 18:00。坐地鐵到圓山公園再步行 15 分鐘；停車場很小。人會很多。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%20%E6%9C%AD%E5%B9%8C&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>約 13:15 午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%99%E3%81%BF%E3%82%8C%20%E6%9C%AD%E5%B9%8C%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Sumire 薄野</a>味噌拉麵，11:00 至 24:00，先打電話。如果走國道230號，就改去定山溪的 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%A3%9F%E5%A0%82%E3%81%84%E3%81%A1%20%E5%AE%9A%E5%B1%B1%E6%B8%93" target="_blank" rel="noopener">Shokudo Ichi</a>，營業到 15:00。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BC%9F%E5%AD%90%E5%B1%88%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Ramen Yokocho Teshikaga</a>。19:00 晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%98%E3%82%93%E3%81%8E%E3%81%99%E3%81%8B%E3%82%93%20%E3%83%9E%E3%83%AB%E3%82%BF%E3%82%B1%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Marutake</a>成吉思汗烤羊肉，¥6,000 至 7,999：只接受當天電話預約，15:00 起。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E7%82%89%E7%AB%AF%E7%84%BC%E3%81%8D%20%E7%AF%9D%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Kagari</a>爐端燒。</div></div><div class="mcard"><b>駕車：</b><div>酒店到纜車站 5.8 公里，平常 8 分鐘，冬季約 15 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E8%99%BB%E7%94%B0%E9%83%A1%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA%E6%B4%9E%E7%88%BA%E6%B9%96%E6%B8%A9%E6%B3%897-8&amp;destination=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>高速公路 145 公里，平常 2 小時 02 分鐘，冬季約 2 小時 40 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;travelmode=driving" target="_blank" rel="noopener">路線</a><br>國道230號 107 公里，平常 1 小時 56 分鐘，冬季約 2 小時 35 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E6%9C%89%E7%8F%A0%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4&amp;destination=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:130922_Usuzan_Ropeway_Sobetsu_Hokkaido_Japan01s3.jpg" target="_blank" rel="noopener">有珠山纜車</a> 攝 663highland, CC BY 2.5; <a href="https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%81%93%E7%A5%9E%E5%AE%AE%EF%BC%88Hokkaido_Shrine%EF%BC%89_-_panoramio_(3).jpg" target="_blank" rel="noopener">北海道神宮</a> 攝 t-konno, CC BY-SA 3.0; <a href="https://commons.wikimedia.org/wiki/File:Susukino_at_night.jpg" target="_blank" rel="noopener">薄野夜景</a> 攝 hwoarang17, Public domain.</p>
+  <nav class="dnav"><a class="dprev" href="#day-0101">← 前一天</a><a class="dnext" href="#day-0103">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-0103" data-iso="2027-01-03" role="tabpanel" aria-labelledby="tab-0103" hidden style="--c:var(--c-ride)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">雪</i>第 9 天</span>
+      <span class="ddate">1月3日（日）</span>
+      <h2>手稻 snowboard，藻岩山藍調時刻，蟹宴晚餐</h2>
+      <span class="dbase">snowboard 日 2 · 住宿：Daiwa Roynet，札幌</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E6%89%8B%E7%A8%B2" target="_blank" rel="noopener">☁ 天氣預報 · 手稲</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sapporo_Teine_Ski_Resort._%2831250544382%29.jpg/960px-Sapporo_Teine_Ski_Resort._%2831250544382%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="札幌手稻滑雪場" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>札幌手稻滑雪場</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg/960px-City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="藻岩山看札幌夜景" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>藻岩山看札幌夜景</figcaption></figure><figure class="pola p2"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Kani_Honke_Ekimae_20181130.jpg/960px-Kani_Honke_Ekimae_20181130.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="蟹本家站前本店" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>蟹本家站前本店</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="0103-0"><span class="tm">06:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">早餐，08:15 出發去<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">札幌手稻滑雪場 Highland 區</a>，走免費道路。札樽自動車道快不了多少，還要付路費。比較平緩的 Olympia 區是 19 公里，平常 34 分鐘，冬季約 45 分鐘。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3%20%E6%9C%AD%E5%B9%8C&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0103-1"><span class="tm">09:00 至 14:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">滑雪。上季營業時間是 9:00 至 16:00，2026-27 年度未公布。新年是本地人的高峰期，lift pass 在網上買，9:00 前到。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0103-2"><span class="tm">14:30</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">開車回酒店，泊好車，休息。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0103-3"><span class="tm">16:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">坐的士到<a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">藻岩山纜車</a>，11:00 至 22:00，最後一班上山 21:30，來回 ¥2,100。留到藍調時刻，日落約 16:10。</div><div class="tbtns"><a class="tbtn nav" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E6%9C%AD%E5%B9%8C&amp;travelmode=driving" target="_blank" rel="noopener">導航</a><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0103-4"><span class="tm">晚飯後</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">去看站前通白色燈樹節，亮燈 16:30 至 22:00。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>午餐在滑雪場吃（未做資料搜集）。18:30 晚餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6%20%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Kani Honke 站前本店</a>，懷石料理 ¥7,800 起，要預先 book。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%20%E3%81%A0%E3%82%8B%E3%81%BE%20%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Daruma 本店</a>，1月3日 17:00 重開，要排隊，不接受預約。負責駕駛的人不喝酒，因為明天要還車。</div></div><div class="mcard"><b>駕車：</b><div>單程 21 公里，平常 38 分鐘，冬季約 50 分鐘 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%86%E3%82%A4%E3%83%8D%20%E3%83%8F%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%BE%E3%83%BC%E3%83%B3&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  <details class="why"><summary>Lift pass、裝備和刪掉的行程</summary><div>一日 lift pass 網上 ¥8,800，櫃檯 ¥9,800。在滑雪場租裝備（12月26日至1月3日價錢）：board 和 boots ¥10,500，連外套和褲 ¥18,900。停車費未查到。為了滑雪刪掉了札幌啤酒博物館和 GARAKU 湯咖喱。白色戀人公園 1月3日 10:00 至 17:00 開放（1月2日休息）；大倉山纜車 12月31日至1月3日休息。</div></details>
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Sapporo_Teine_Ski_Resort._(31250544382).jpg" target="_blank" rel="noopener">札幌手稻滑雪場</a> 攝 MIKI Yoshihito, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg" target="_blank" rel="noopener">藻岩山看札幌夜景</a> 攝 掬茶, CC BY-SA 4.0; <a href="https://commons.wikimedia.org/wiki/File:Kani_Honke_Ekimae_20181130.jpg" target="_blank" rel="noopener">蟹本家站前本店</a> 攝 円周率３パーセント, CC BY-SA 4.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-0102">← 前一天</a><a class="dnext" href="#day-0104">後一天 →</a></nav>
+</section>
+<section class="tabpane daypane" id="day-0104" data-iso="2027-01-04" role="tabpanel" aria-labelledby="tab-0104" hidden style="--c:var(--c-move)">
+  <header class="dhero">
+    <div class="dtxt">
+      <span class="dno"><i class="hk">旅</i>第 10 天</span>
+      <span class="ddate">1月4日（一）</span>
+      <h2>還車，飛回家</h2>
+      <span class="dbase">HX691 15:20</span>
+      <div class="pills"><a class="pill" href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;travelmode=driving" target="_blank" rel="noopener">🗺 今日路線</a><a class="pill" href="https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%20%E5%8D%83%E6%AD%B3" target="_blank" rel="noopener">☁ 天氣預報 · 千歳</a><span class="pill quiet">🌇 日落約 16:05</span></div>
+    </div>
+    <div class="polas"><figure class="pola p0"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Miso_ramen_of_Sapporo_01.jpg/960px-Miso_ramen_of_Sapporo_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="札幌味噌拉麵" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>札幌味噌拉麵</figcaption></figure><figure class="pola p1"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/New_Chitose_Airport_011.jpg/960px-New_Chitose_Airport_011.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" alt="新千歲機場" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>新千歲機場</figcaption></figure></div>
+  </header>
+  <div class="prog"><span class="ptxt" data-tpl="已完成 {a} / {b} 項"></span><div class="pbar"><i></i></div><button type="button" class="preset">重設</button></div>
+  <ol class="tl"><li class="ti" data-id="0104-0"><span class="tm">07:00</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">早餐。09:45 離開酒店，停車場 6:00 開始開放。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0104-1"><span class="tm">·</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">在營業所附近加油，然後 11:15 至 11:45 還車。營業所營業時間 7:00 至 21:00，還車期限是 12:30。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li><li class="ti" data-id="0104-2"><span class="tm">12:15</span><div class="tc"><span class="nexttag">下一項</span><div class="tx">到航廈吃午餐，距離 15:20 的航班還有很多時間。</div><div class="tbtns"><button type="button" class="tbtn done" aria-pressed="false" data-on="已完成" data-off="完成">完成</button></div></div></li></ol>
+  <div class="mcards"><div class="mcard"><b>食：</b><div>早餐在酒店 buffet。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%80%8D%E7%85%8E%E8%88%8E%20%E5%85%83%E7%A5%96%E3%81%95%E3%81%A3%E3%81%BD%E3%82%8D%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%A8%AA%E4%B8%81%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">Ramen Baisensha</a>，8:00 起營業。午餐 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">北海道拉麵道場</a>，國內線 3F，在安檢前。Backup 是 <a href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A9%E3%82%93%E3%81%B6%E3%82%8A%E8%8C%B6%E5%B1%8B%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF" target="_blank" rel="noopener">どんぶり茶屋</a>，10:30 至 20:30。</div></div><div class="mcard"><b>駕車：</b><div>47 km，平時 53 分鐘，冬天約 1 小時 10 分 <a href="https://www.google.com/maps/dir/?api=1&amp;origin=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%979%E6%9D%A1%E8%A5%BF5%E4%B8%81%E7%9B%AE1-1&amp;destination=%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E5%96%B6%E6%A5%AD%E6%89%80&amp;travelmode=driving" target="_blank" rel="noopener">路線</a></div></div></div>
+  
+  <p class="credits">相片來自 Wikimedia Commons（部分在其他季節拍攝）：<a href="https://commons.wikimedia.org/wiki/File:Miso_ramen_of_Sapporo_01.jpg" target="_blank" rel="noopener">札幌味噌拉麵</a> 攝 ノボホショコロトソ, CC BY 4.0; <a href="https://commons.wikimedia.org/wiki/File:New_Chitose_Airport_011.jpg" target="_blank" rel="noopener">新千歲機場</a> 攝 Tennen-Gas, CC BY-SA 3.0.</p>
+  <nav class="dnav"><a class="dprev" href="#day-0103">← 前一天</a><a class="dnext" href="#overview">總覽 →</a></nav>
+</section>
+<footer class="foot">よいお年を · 路線 v6 · 更新於 2026年12月3日 · 價錢會變動，付款前請再確認<br>中英文版路線相同</footer>
 </div><script>
 document.querySelectorAll('.tab').forEach(function(btn){
   btn.addEventListener('click', function(){
@@ -786,7 +809,7 @@ document.querySelectorAll('.tab').forEach(function(btn){
   var KEY = 'hok-2627-v5-checks', saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) {}
   document.querySelectorAll('.check input').forEach(function(cb){
-    cb.checked = !!saved[cb.id];
+    cb.checked = (cb.id in saved) ? !!saved[cb.id] : cb.closest('li').hasAttribute('data-done');
     cb.closest('li').classList.toggle('done', cb.checked);
     cb.addEventListener('change', function(){
       saved[cb.id] = cb.checked;
@@ -794,6 +817,109 @@ document.querySelectorAll('.tab').forEach(function(btn){
       try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e) {}
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var panes = [].slice.call(document.querySelectorAll('.tabpane'));
+  var tabs = [].slice.call(document.querySelectorAll('.dtab'));
+  var bar = document.querySelector('.dbar'), mark = document.getElementById('dbar-top');
+  function barTop(){ return mark ? mark.getBoundingClientRect().top + window.scrollY : 0; }
+  var KEY = 'hok-2627-v7-days', st = {};
+  try { st = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { st = {}; }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} }
+
+  function todayPane(){
+    var j = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    var p = document.querySelector('.daypane[data-iso="' + j + '"]');
+    return p ? p.id : null;
+  }
+  function show(id){
+    if (!document.getElementById(id) || !document.getElementById(id).classList.contains('tabpane')) id = 'overview';
+    panes.forEach(function(p){ p.hidden = p.id !== id; });
+    tabs.forEach(function(t){
+      var on = t.getAttribute('aria-controls') === id;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if (on) {
+        var r = t.parentNode;
+        r.scrollLeft = t.offsetLeft - (r.clientWidth - t.offsetWidth) / 2;
+      }
+    });
+    return id;
+  }
+  function toBar(){ var y = barTop(); if (window.scrollY > y) window.scrollTo({ top: y, behavior: 'instant' }); }
+  function route(first){
+    var h = decodeURIComponent(location.hash.slice(1));
+    if (!h) { show(first ? (todayPane() || 'overview') : 'overview'); return; }
+    var el = document.getElementById(h);
+    if (el && el.classList.contains('tabpane')) {
+      show(h);
+      if (h === 'overview') { if (!first) toBar(); } else { window.scrollTo({ top: barTop(), behavior: 'instant' }); if (first) window.addEventListener('load', function(){ window.scrollTo({ top: barTop(), behavior: 'instant' }); }); }
+      return;
+    }
+    var pane = el && el.closest('.tabpane');
+    show(pane ? pane.id : 'overview');
+    if (el) {
+      var go = function(){ el.scrollIntoView({ behavior: first ? 'instant' : 'smooth' }); };
+      setTimeout(go, 0);
+      if (first) window.addEventListener('load', function(){ setTimeout(go, 60); });
+    }
+  }
+  window.addEventListener('hashchange', function(){ route(false); });
+  route(true);
+
+  // arrow keys move between tabs
+  if (bar) bar.addEventListener('keydown', function(e){
+    var i = tabs.indexOf(document.activeElement);
+    if (i < 0 || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
+    var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+    n.focus(); n.click(); e.preventDefault();
+  });
+
+  // done buttons, progress, "next" marker; saved on this device only
+  document.querySelectorAll('.daypane').forEach(function(p){
+    var items = [].slice.call(p.querySelectorAll('.ti'));
+    var txt = p.querySelector('.ptxt'), bari = p.querySelector('.pbar i');
+    function paint(){
+      var n = 0, marked = false;
+      items.forEach(function(li){
+        var on = !!st[li.getAttribute('data-id')], b = li.querySelector('.done');
+        li.classList.toggle('isdone', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.textContent = on ? b.getAttribute('data-on') : b.getAttribute('data-off');
+        li.classList.remove('isnext');
+        if (on) n++; else if (!marked) { li.classList.add('isnext'); marked = true; }
+      });
+      txt.textContent = txt.getAttribute('data-tpl').replace('{a}', n).replace('{b}', items.length);
+      bari.style.width = (items.length ? 100 * n / items.length : 0) + '%';
+    }
+    items.forEach(function(li){
+      li.querySelector('.done').addEventListener('click', function(){
+        var k = li.getAttribute('data-id');
+        if (st[k]) delete st[k]; else st[k] = 1;
+        save(); paint();
+      });
+    });
+    p.querySelector('.preset').addEventListener('click', function(){
+      items.forEach(function(li){ delete st[li.getAttribute('data-id')]; });
+      save(); paint();
+    });
+    paint();
+  });
+
+  // countdown in the header
+  var c = document.querySelector('.count');
+  if (c) {
+    var start = new Date(c.getAttribute('data-start') + 'T00:00:00+09:00'), now = new Date();
+    var d = Math.ceil((start - now) / 864e5);
+    if (d > 0) c.innerHTML = c.getAttribute('data-tpl-before').replace('{d}', d);
+    else {
+      var k = Math.floor((now - start) / 864e5) + 1;
+      if (k <= 10) c.innerHTML = c.getAttribute('data-tpl-during').replace('{n}', k);
+      else c.textContent = c.getAttribute('data-after');
+    }
+  }
 })();
 </script>
 </body>
