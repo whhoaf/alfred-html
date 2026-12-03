@@ -27,6 +27,7 @@ sources:
   - /home/hermes/Brain/projects/hokkaido-2026-27/source-files/research/20-stay-photos-v5.json
   - /home/hermes/Brain/projects/hokkaido-2026-27/source-files/route-v5-brief.md
   - /home/hermes/Brain/projects/hokkaido-2026-27/source-files/route-v6-brief.md
+  - /home/hermes/Brain/projects/hokkaido-2026-27/source-files/research/24-meal-update.md
 wiki_links: []
 created: 2026-11-02
 updated: 2026-12-03
